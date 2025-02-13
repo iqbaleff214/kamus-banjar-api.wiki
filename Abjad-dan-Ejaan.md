@@ -1,0 +1,27 @@
+Penulisan entri dalam kamus ini disusun secara alfabetis, berurutan dari kata dasar, kata berimbuhan, kata berulang, dan frasa (gabungan kata). Pemenggalan suku kata berdasarkan Pedoman Umum Ejaan Bahasa Indonesia yang Disempurnakan. Ditambah dengan sebagian contoh penggunaan kosakatanya, serta penjelasan secara singkat mengenai fonologi dan morfologi BBDH. Bagi huruf yang dimasukkan ke dalam tanda kurung `(...)` menunjukkan bahwa huruf tersebut tidak dipakai dalam penulisan BBDH. Adapun abjadnya sebagai berikut,
+
+- `a`
+- `b`
+- `c`
+- `d`
+- `(e)`
+- `(f)`
+- `g`
+- `h`
+- `i`
+- `j`
+- `k`
+- `l`
+- `m`
+- `n/ng-ny`
+- `(o)`
+- `p`
+- `(q)`
+- `r`
+- `s`
+- `t`
+- `u`
+- `(v)`
+- `w`
+- `y`
+- `(z)`
