@@ -7,3 +7,4 @@
   - [Entri Pokok](Bentuk-Persukuan#entri-pokok)
   - [Imbuhan](Bentuk-Persukuan#imbuhan)
   - [Reduplikasi](Bentuk-Persukuan#reduplikasi)
+- [Kategori Kelas Kata](Kategori-Kelas-Kata)
